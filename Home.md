@@ -2,7 +2,9 @@
 
 Property Inject is simple CDI extension to support injection of java.util.Properties values. 
 
-Stop writing code like this to retrieve a value from a configuration file:
+## Before & After
+
+Simplify code like this to retrieve a value from a configuration file:
 
 ```java
 package com.example;
