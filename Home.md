@@ -4,7 +4,7 @@ Property Inject is simple CDI extension to support injection of java.util.Proper
 
 ## Before & After
 
-Simplify code like this to retrieve a value from a configuration file:
+**Before** - Simplify code like this to retrieve a value from a configuration file:
 
 ```java
 package com.example;
@@ -36,7 +36,7 @@ public class SampleBean {
 }
 ```
 
-Instead, inject values directly into fields and parameters:
+**After** - Values are injected directly into fields and parameters:
 
 ```java
 package com.example;
