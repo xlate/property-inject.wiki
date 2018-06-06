@@ -1,6 +1,6 @@
 # Welcome to the property-inject wiki!
 
-Property Inject is simple CDI extension to support injection of java.util.Properties values. See [Usage](../Usage) for examples.
+Property Inject is simple CDI extension to support injection of java.util.Properties values. See [Usage](Usage) for examples.
 
 ## Before & After
 
